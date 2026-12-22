@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Visualizer Radio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="jukebox-container">
+        <header class="player-header">
+            <div class="badge">NOW PLAYING</div>
+            <h1 id="track-title">Select a Track</h1>
+            <p id="track-artist">Radio Jukebox</p>
+        </header>
+
+        <div class="canvas-wrapper">
+            <canvas id="canvas" width="600" height="600"></canvas>
+        </div>
+
+        <div class="audio-controls">
+            <audio id="audio" controls></audio>
+            <div class="custom-upload-wrapper">
+                <label for="file" class="upload-btn">
+                    <span>+ Your own song</span>
+                    <input type="file" id="file" accept="audio/*">
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div class="playlist-section">
+        <div class="playlist-header">
+            <h2>📻 Jukebox selection</h2>
+            <p>Pick a tune or upload your own!</p>
+        </div>
+
+        <div class="song-list" id="song-list">
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
